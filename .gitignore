@@ -1,0 +1,39 @@
+# Rust and ESP-IDF generated output
+/target/
+/.embuild/
+/build/
+/sdkconfig
+/sdkconfig.old
+/sdkconfig.*.old
+*.elf
+*.bin
+*.map
+*.hex
+*.uf2
+
+# Local npm and Visa CLI state
+node_modules/
+/.visa-cli-tools/
+/.visa-cli/
+/.npm/
+npm-debug.log*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+/.cargo/config.local.toml
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs, scratch files, and editor metadata
+*.log
+*.swp
+*.swo
+*.tmp
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db

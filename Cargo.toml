@@ -1,0 +1,26 @@
+[package]
+name = "visacli-device-firmware-std"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = ["diy"]
+diy = []
+
+[dependencies]
+anyhow = "1"
+embedded-svc = "0.28"
+esp-idf-sys = { version = "0.36", features = ["binstart"] }
+esp-idf-svc = "0.51"
+esp-idf-hal = "0.45"
+log = "0.4"
+serde_json = "1"
+
+[build-dependencies]
+embuild = { version = "0.33", features = ["espidf"] }
+
+[profile.dev]
+opt-level = "s"
+
+[profile.release]
+opt-level = "s"
