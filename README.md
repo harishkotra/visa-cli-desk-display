@@ -4,6 +4,9 @@ Visa CLI Desk Display is a button-operated screen for agent status and recent pu
 
 **Demo mode** runs with local samples and labels them on the display. **Live mode** calls the official Visa CLI through a bridge running on your Mac and uses Visa’s browser onboarding for owner approval.
 
+<img width="2560" height="1183" alt="2026-11-27 20 01 52" src="https://github.com/user-attachments/assets/48b85d05-ed3d-423f-9558-04785e8a30f9" />
+https://github.com/user-attachments/assets/4b1ccce1-7585-4344-8fc2-6bf8df7a3f8b
+
 ## Hardware and software
 
 | Part | Role |
