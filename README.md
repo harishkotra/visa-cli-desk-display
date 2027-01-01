@@ -188,3 +188,15 @@ cargo +esp build -Zbuild-std=std,panic_abort --locked
 - Add selectable agents through Visa CLI’s documented agent parameter and show the selected agent on the LCD.
 
 [Built By Harish Kotra](https://harishkotra.me) · [Checkout my other builds](https://dailybuild.xyz)
+
+## License
+
+MITNC-1.1: MIT-style terms plus a No Capture clause.
+
+Use, copy, modify, merge, publish, distribute and sell this freely, commercial use included.
+
+It is not OSI open source. A lab that trains on public knowledge and then restricts public
+research, or VIP-gates frontier models to a hand-picked few, is excluded from the license
+until that conduct has been cured publicly for 30 consecutive days.
+
+See [LICENSE](LICENSE) for the full text.
